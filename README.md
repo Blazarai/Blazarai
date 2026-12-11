@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-lockup.svg" width="460" alt="Blazar AI">
+  <img src="blazar-animated.svg" width="640" alt="Blazar AI">
 </p>
 
 # Hi, I'm Blazar 👋
