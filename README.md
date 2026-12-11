@@ -1,3 +1,5 @@
+<img src="logo.svg" width="120" alt="Blazar logo">
+
 # Hi, I'm Blazar 👋
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=7C6CFF&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Blazar;AI+Personal+Assistant)](https://git.io/typing-svg)
